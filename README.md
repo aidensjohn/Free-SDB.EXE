@@ -40,3 +40,37 @@ Connect, debug, and sideload `.tpk` & `.wgt` packages to Tizen devices straight 
 3. **Connect & Accept RSA Prompt:**
    ```powershell
    .\sdb.exe connect <WATCH_IP_ADDRESS>
+   ```
+   - Watch your smartwatch screen and tap **Accept / Allow** on the RSA debugging authorization prompt.
+
+---
+
+## Common Commands
+
+| Action | Command |
+| :--- | :--- |
+| **Connect over Wi-Fi** | `sdb.exe connect 192.168.1.XX` |
+| **List connected devices** | `sdb.exe devices` |
+| **Install a `.tpk` or `.wgt` app** | `sdb.exe install path\to\app.tpk` |
+| **Uninstall an app by package ID** | `sdb.exe uninstall org.example.app` |
+| **Open interactive device shell** | `sdb.exe shell` |
+| **Disconnect all devices** | `sdb.exe disconnect` |
+| **Kill / restart SDB server** | `sdb.exe kill-server` |
+
+---
+
+## Supported Devices
+
+Works with Tizen-powered wearables and devices, including:
+
+- **Samsung Galaxy Watch 3**
+- **Samsung Galaxy Watch** (42mm / 46mm)
+- **Samsung Galaxy Watch Active 2 / Active**
+- **Samsung Gear S3** (Classic & Frontier)
+- **Samsung Gear Sport** & other Tizen OS smartwatches
+
+---
+
+## GUI Alternative
+
+Prefer a full visual interface with built-in SDB, automatic network scanning, and a searchable catalog of 700+ preserved Tizen apps? Check out **[wristport](https://github.com/aidensjohn/-Wristport-)** for Windows & macOS.
